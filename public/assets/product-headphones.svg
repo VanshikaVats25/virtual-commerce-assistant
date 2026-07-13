@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Pulse Noise-Canceling Headphones</title>
+  <rect width="480" height="320" fill="#edf1f7"/>
+  <circle cx="240" cy="164" r="108" fill="#d6e2ef"/>
+  <path d="M142 166c0-62 43-106 98-106s98 44 98 106" fill="none" stroke="#162124" stroke-width="22" stroke-linecap="round"/>
+  <rect x="108" y="150" width="72" height="104" rx="28" fill="#087f7b"/>
+  <rect x="300" y="150" width="72" height="104" rx="28" fill="#087f7b"/>
+  <rect x="126" y="169" width="38" height="66" rx="18" fill="#f5f6f1"/>
+  <rect x="316" y="169" width="38" height="66" rx="18" fill="#f5f6f1"/>
+  <path d="M194 88c14-8 29-12 46-12s32 4 46 12" fill="none" stroke="#d85b45" stroke-width="9" stroke-linecap="round"/>
+  <rect x="188" y="236" width="104" height="18" rx="9" fill="#f2b441"/>
+</svg>

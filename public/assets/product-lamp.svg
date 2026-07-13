@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Luma LED Study Lamp</title>
+  <rect width="480" height="320" fill="#f7f1df"/>
+  <circle cx="312" cy="104" r="72" fill="#ffe4a5"/>
+  <path d="M238 146l72-72" stroke="#162124" stroke-width="16" stroke-linecap="round"/>
+  <path d="M184 226l54-80" stroke="#162124" stroke-width="16" stroke-linecap="round"/>
+  <path d="M296 64h72l-20 70h-92z" fill="#087f7b"/>
+  <circle cx="238" cy="146" r="20" fill="#d85b45"/>
+  <circle cx="184" cy="226" r="22" fill="#087f7b"/>
+  <rect x="118" y="246" width="156" height="26" rx="13" fill="#162124"/>
+  <path d="M316 142l-18 30M350 142l18 30M333 154v36" stroke="#f2b441" stroke-width="8" stroke-linecap="round"/>
+</svg>

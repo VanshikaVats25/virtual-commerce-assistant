@@ -1,0 +1,2 @@
+# This project uses only the Python standard library.
+# No pip install step is required.

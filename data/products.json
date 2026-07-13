@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p-smart-speaker",
+    "name": "Aura AI Smart Speaker",
+    "category": "Electronics",
+    "price": 3499,
+    "rating": 4.7,
+    "stock": 18,
+    "badge": "Voice Pick",
+    "image": "/assets/product-speaker.svg",
+    "description": "Compact smart speaker with room-filling sound and hands-free control.",
+    "tags": ["assistant", "speaker", "ai", "music", "smart home"]
+  },
+  {
+    "id": "p-headphones",
+    "name": "Pulse Noise-Canceling Headphones",
+    "category": "Electronics",
+    "price": 5999,
+    "rating": 4.8,
+    "stock": 12,
+    "badge": "Best Seller",
+    "image": "/assets/product-headphones.svg",
+    "description": "Wireless headphones with active noise canceling and 40-hour battery life.",
+    "tags": ["headphones", "wireless", "music", "travel", "audio"]
+  },
+  {
+    "id": "p-fitness-band",
+    "name": "Stride Smart Fitness Band",
+    "category": "Fitness",
+    "price": 2499,
+    "rating": 4.5,
+    "stock": 24,
+    "badge": "Trending",
+    "image": "/assets/product-band.svg",
+    "description": "Tracks steps, heart rate, workouts, sleep, and phone alerts.",
+    "tags": ["fitness", "watch", "band", "health", "sports"]
+  },
+  {
+    "id": "p-hoodie",
+    "name": "CloudSoft Cotton Hoodie",
+    "category": "Fashion",
+    "price": 1499,
+    "rating": 4.4,
+    "stock": 30,
+    "badge": "New",
+    "image": "/assets/product-hoodie.svg",
+    "description": "Relaxed-fit cotton hoodie made for college, travel, and casual wear.",
+    "tags": ["hoodie", "fashion", "cotton", "winter", "clothes"]
+  },
+  {
+    "id": "p-lamp",
+    "name": "Luma LED Study Lamp",
+    "category": "Home",
+    "price": 1199,
+    "rating": 4.6,
+    "stock": 21,
+    "badge": "Deal",
+    "image": "/assets/product-lamp.svg",
+    "description": "Adjustable LED lamp with three brightness levels and USB charging.",
+    "tags": ["lamp", "study", "desk", "home", "student"]
+  },
+  {
+    "id": "p-organizer",
+    "name": "Tidy Desk Organizer Set",
+    "category": "Home",
+    "price": 899,
+    "rating": 4.3,
+    "stock": 40,
+    "badge": "Budget",
+    "image": "/assets/product-organizer.svg",
+    "description": "Modular desk organizer for stationery, cables, notes, and gadgets.",
+    "tags": ["desk", "organizer", "home", "student", "office"]
+  },
+  {
+    "id": "p-coffee-kit",
+    "name": "BrewMate Coffee Kit",
+    "category": "Kitchen",
+    "price": 1299,
+    "rating": 4.6,
+    "stock": 16,
+    "badge": "Deal",
+    "image": "/assets/product-coffee.svg",
+    "description": "Ceramic pour-over kit with reusable filter and measuring scoop.",
+    "tags": ["coffee", "kitchen", "ceramic", "morning", "brew"]
+  },
+  {
+    "id": "p-bottle",
+    "name": "Hydra Steel Bottle",
+    "category": "Lifestyle",
+    "price": 699,
+    "rating": 4.5,
+    "stock": 50,
+    "badge": "Value",
+    "image": "/assets/product-bottle.svg",
+    "description": "Leakproof stainless steel bottle that keeps drinks cool for 18 hours.",
+    "tags": ["bottle", "water", "steel", "college", "travel"]
+  },
+  {
+    "id": "p-protein",
+    "name": "Plant Protein Starter Pack",
+    "category": "Fitness",
+    "price": 1899,
+    "rating": 4.2,
+    "stock": 14,
+    "badge": "Healthy",
+    "image": "/assets/product-protein.svg",
+    "description": "Vegan protein blend with shaker, sample sachets, and nutrition guide.",
+    "tags": ["protein", "fitness", "vegan", "health", "gym"]
+  },
+  {
+    "id": "p-air-purifier",
+    "name": "Breeze Mini Air Purifier",
+    "category": "Home",
+    "price": 3299,
+    "rating": 4.4,
+    "stock": 10,
+    "badge": "Limited",
+    "image": "/assets/product-purifier.svg",
+    "description": "Portable purifier for small rooms with quiet fan and replaceable filter.",
+    "tags": ["air", "purifier", "home", "health", "desk"]
+  }
+]

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AssistMart | Virtual Assistant E-Commerce</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="AssistMart home">
+        <span class="brand-mark">AM</span>
+        <span>
+          <strong>AssistMart</strong>
+          <small>Virtual shopping assistant</small>
+        </span>
+      </a>
+
+      <div class="topbar-actions">
+        <span class="live-pill" aria-live="polite">
+          <span id="serverDot" class="live-dot"></span>
+          <span id="serverLabel">Connecting</span>
+        </span>
+        <button id="cartJump" class="cart-jump" type="button">
+          Cart
+          <span id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="catalog-area" aria-labelledby="catalogTitle">
+        <div class="catalog-head">
+          <div>
+            <p class="eyebrow">Local server project</p>
+            <h1 id="catalogTitle">Smart commerce desk</h1>
+          </div>
+          <div class="metric-strip" aria-label="Store metrics">
+            <span><strong id="productMetric">0</strong> products</span>
+            <span><strong id="cartMetric">0</strong> in cart</span>
+            <span><strong id="liveMetric">Live</strong> stream</span>
+          </div>
+        </div>
+
+        <div class="toolbar" aria-label="Product controls">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="searchInput" type="search" autocomplete="off" placeholder="headphones, desk, fitness">
+          </label>
+
+          <label class="sort-box">
+            <span>Sort</span>
+            <select id="sortSelect">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price low</option>
+              <option value="price-high">Price high</option>
+              <option value="rating">Rating</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="categoryTabs" class="category-tabs" role="tablist" aria-label="Product categories"></div>
+
+        <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <aside class="side-stack" aria-label="Assistant and cart">
+        <section class="assistant-panel" aria-labelledby="assistantTitle">
+          <div class="panel-title">
+            <div>
+              <p class="eyebrow">Assistant</p>
+              <h2 id="assistantTitle">Shopping voice desk</h2>
+            </div>
+            <label class="speak-toggle">
+              <input id="speakToggle" type="checkbox">
+              <span>Speak</span>
+            </label>
+          </div>
+
+          <div id="messages" class="messages" aria-live="polite"></div>
+          <div id="assistantProducts" class="assistant-products"></div>
+          <div id="suggestionChips" class="suggestion-chips"></div>
+
+          <form id="assistantForm" class="assistant-form">
+            <button id="voiceButton" class="icon-button" type="button" title="Voice input" aria-label="Voice input">
+              Mic
+            </button>
+            <input id="assistantInput" type="text" autocomplete="off" placeholder="Ask for products, cart, checkout, or orders">
+            <button id="assistantSend" type="submit">Send</button>
+          </form>
+        </section>
+
+        <section id="cartPanel" class="cart-panel" aria-labelledby="cartTitle">
+          <div class="panel-title">
+            <div>
+              <p class="eyebrow">Checkout</p>
+              <h2 id="cartTitle">Cart summary</h2>
+            </div>
+            <strong id="cartTotal">INR 0</strong>
+          </div>
+
+          <ul id="cartList" class="cart-list"></ul>
+          <p id="emptyCart" class="empty-state">Your cart is empty.</p>
+
+          <form id="checkoutForm" class="checkout-form">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" required placeholder="Your name">
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" required placeholder="you@example.com">
+            </label>
+            <label>
+              <span>Address</span>
+              <textarea name="address" rows="2" required placeholder="Delivery address"></textarea>
+            </label>
+            <button id="checkoutButton" type="submit">Place order</button>
+          </form>
+
+          <div id="orderResult" class="order-result" hidden></div>
+        </section>
+
+        <section class="tracker-panel" aria-labelledby="trackerTitle">
+          <div class="panel-title compact">
+            <div>
+              <p class="eyebrow">Tracking</p>
+              <h2 id="trackerTitle">Order status</h2>
+            </div>
+          </div>
+
+          <form id="trackForm" class="track-form">
+            <label>
+              <span>Order ID</span>
+              <input id="trackInput" type="text" autocomplete="off" placeholder="SVA-20260712-ABC123">
+            </label>
+            <button type="submit">Track</button>
+          </form>
+
+          <div id="trackResult" class="track-result" hidden></div>
+        </section>
+
+        <section class="live-feed" aria-labelledby="feedTitle">
+          <div class="panel-title compact">
+            <div>
+              <p class="eyebrow">Activity</p>
+              <h2 id="feedTitle">Server events</h2>
+            </div>
+          </div>
+          <ul id="liveFeedList"></ul>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

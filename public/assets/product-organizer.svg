@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Tidy Desk Organizer Set</title>
+  <rect width="480" height="320" fill="#eef3f2"/>
+  <rect x="102" y="108" width="276" height="136" rx="14" fill="#d8dfdc"/>
+  <rect x="118" y="126" width="82" height="100" rx="8" fill="#087f7b"/>
+  <rect x="214" y="126" width="62" height="100" rx="8" fill="#f2b441"/>
+  <rect x="290" y="126" width="72" height="100" rx="8" fill="#d85b45"/>
+  <path d="M136 88v126M156 72v142M176 92v122" stroke="#162124" stroke-width="8" stroke-linecap="round"/>
+  <path d="M228 146h34M228 168h34M228 190h34" stroke="#162124" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="326" cy="176" r="24" fill="#f5f6f1"/>
+  <path d="M312 176h28M326 162v28" stroke="#2f5f98" stroke-width="7" stroke-linecap="round"/>
+  <rect x="96" y="244" width="288" height="18" rx="9" fill="#bac7c3"/>
+</svg>

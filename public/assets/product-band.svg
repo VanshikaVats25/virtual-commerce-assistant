@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Stride Smart Fitness Band</title>
+  <rect width="480" height="320" fill="#eef5ee"/>
+  <path d="M214 38h52l20 90h-92z" fill="#162124"/>
+  <path d="M194 192h92l-20 90h-52z" fill="#162124"/>
+  <rect x="174" y="100" width="132" height="112" rx="34" fill="#087f7b"/>
+  <rect x="196" y="120" width="88" height="72" rx="18" fill="#f5f6f1"/>
+  <path d="M218 158l16 17 32-42" fill="none" stroke="#247c4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="142" cy="224" r="16" fill="#f2b441"/>
+  <circle cx="338" cy="92" r="18" fill="#d85b45"/>
+  <path d="M90 110h58M332 230h58" stroke="#b8ccc4" stroke-width="12" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Aura AI Smart Speaker</title>
+  <rect width="480" height="320" fill="#e9f3ef"/>
+  <rect x="70" y="210" width="340" height="32" rx="16" fill="#c8d8d3"/>
+  <rect x="178" y="64" width="124" height="174" rx="28" fill="#162124"/>
+  <rect x="194" y="88" width="92" height="112" rx="22" fill="#2d3d42"/>
+  <circle cx="240" cy="144" r="38" fill="#087f7b"/>
+  <circle cx="240" cy="144" r="19" fill="#f5f6f1"/>
+  <path d="M178 112c-34 10-54 28-62 54M302 112c34 10 54 28 62 54" fill="none" stroke="#d85b45" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="214" cy="218" r="5" fill="#f2b441"/>
+  <circle cx="240" cy="218" r="5" fill="#f2b441"/>
+  <circle cx="266" cy="218" r="5" fill="#f2b441"/>
+</svg>

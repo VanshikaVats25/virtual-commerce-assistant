@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Breeze Mini Air Purifier</title>
+  <rect width="480" height="320" fill="#edf1f7"/>
+  <rect x="166" y="58" width="148" height="214" rx="34" fill="#f5f6f1"/>
+  <rect x="188" y="88" width="104" height="134" rx="24" fill="#d8dfdc"/>
+  <circle cx="240" cy="154" r="44" fill="#087f7b"/>
+  <circle cx="240" cy="154" r="15" fill="#f5f6f1"/>
+  <path d="M240 110v32M240 166v32M196 154h32M252 154h32" stroke="#f5f6f1" stroke-width="8" stroke-linecap="round"/>
+  <rect x="208" y="236" width="64" height="12" rx="6" fill="#162124"/>
+  <path d="M108 114c34-28 70-28 104 0M268 114c34-28 70-28 104 0" fill="none" stroke="#2f5f98" stroke-width="10" stroke-linecap="round"/>
+  <path d="M110 206c28 22 58 22 86 0M284 206c28 22 58 22 86 0" fill="none" stroke="#f2b441" stroke-width="10" stroke-linecap="round"/>
+</svg>

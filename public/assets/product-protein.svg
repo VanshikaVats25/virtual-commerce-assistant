@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Plant Protein Starter Pack</title>
+  <rect width="480" height="320" fill="#eff4e8"/>
+  <rect x="170" y="80" width="138" height="184" rx="22" fill="#f5f6f1"/>
+  <rect x="184" y="60" width="110" height="34" rx="12" fill="#162124"/>
+  <rect x="188" y="128" width="102" height="78" rx="12" fill="#247c4f"/>
+  <path d="M216 172c8-26 38-42 58-26-4 28-32 48-58 26z" fill="#e6f2de"/>
+  <path d="M218 172c18-4 34-14 48-28" stroke="#247c4f" stroke-width="6" stroke-linecap="round"/>
+  <rect x="320" y="126" width="54" height="120" rx="18" fill="#2f5f98"/>
+  <rect x="326" y="104" width="42" height="26" rx="8" fill="#162124"/>
+  <path d="M116 206h70M112 230h76" stroke="#f2b441" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="132" cy="112" r="26" fill="#d85b45"/>
+</svg>
